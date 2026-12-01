@@ -17,7 +17,7 @@ São de 250 a 300 câmeras, espalhadas pelas bases, cujas filmagens saem dos HDs
 
 ## Projetos pessoais
 
-- **[League of 2D](https://github.com/fvidal7/league-of-2d)**: MOBA 2D em pixel art para jogar com os amigos no navegador. Servidor autoritativo em Colyseus, cliente em Phaser.
+- **[League of 2D](https://github.com/fvidal7/league-of-2d)**: MOBA 2D em pixel art para jogar com os amigos no navegador, no computador ou no celular. Servidor autoritativo em Colyseus, cliente em Phaser.
 - **[Gatos Táticos](https://github.com/fvidal7/gatos-taticos)**: autobattler de gatos para celular, contra bots ou online por código de sala. [Jogar](https://gatos-taticos.vercel.app)
 - **[Edito Drone](https://github.com/fvidal7/edito-drone)**: edita os vídeos do meu drone para Reels e YouTube. Faz a triagem dos takes, o recorte 9:16, a cor e a montagem na música.
 - **[BateraRush](https://github.com/fvidal7/batera-rush)**: Guitar Hero para bateria eletrônica, lendo os pads por USB MIDI.
