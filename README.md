@@ -27,3 +27,5 @@ São de 250 a 300 câmeras, espalhadas pelas bases, cujas filmagens saem dos HDs
 - **[VisitRote](https://github.com/fvidal7/VisitRote)**: mapa para marcar os pontos turísticos da região que a gente já visitou. [Abrir](https://visit-rote.vercel.app)
 
 Uso mais JavaScript e TypeScript, React, Node, Python e MongoDB. Kotlin quando o problema está no celular. Hospedo na Vercel ou em VPS.
+
+[LinkedIn](https://www.linkedin.com/in/felipevidal-ti/) · felipevidalmo@gmail.com
